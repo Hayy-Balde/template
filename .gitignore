@@ -1,0 +1,7 @@
+.venv/
+data/raw/
+data/processed/
+*.tif
+.ipynb_checkpoints/
+.env
+*credentials*
